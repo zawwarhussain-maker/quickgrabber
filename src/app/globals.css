@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-bg: #080F20;
+  --brand-secondary: #0D1729;
+  --brand-card: #111C31;
+  --brand-primary: #2563EB;
+  --brand-accent: #3B82F6;
+  --brand-cyan: #60A5FA;
+  --brand-text: #F8FAFC;
+  --brand-muted: #A8B5C9;
+  --brand-dim: #718096;
+  --brand-border: #25334A;
+  --brand-light-bg: #F5F8FC;
+  --brand-light-text: #0F172A;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-text);
+  font-feature-settings: "rlig" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle engineering background grid */
+.bg-grid-pattern {
+  background-size: 48px 48px;
+  background-image: 
+    linear-gradient(to right, rgba(37, 51, 74, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 51, 74, 0.35) 1px, transparent 1px);
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle 600px at 50% -100px, rgba(37, 99, 235, 0.18), transparent 80%);
+}
+
+.bg-radial-bottom-glow {
+  background: radial-gradient(circle 500px at 50% 120%, rgba(59, 130, 246, 0.12), transparent 70%);
+}
+
+/* Fine border and card surface */
+.surface-card {
+  background-color: var(--brand-card);
+  border: 1px solid var(--brand-border);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.surface-card:hover {
+  border-color: rgba(96, 165, 250, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(8, 15, 32, 0.6), 0 0 20px -5px rgba(37, 99, 235, 0.25);
+}
+
+/* Custom focus ring */
+*:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
