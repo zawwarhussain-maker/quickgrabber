@@ -12,7 +12,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://quickgrabber.com"),
+  metadataBase: new URL("https://www.quickgrabber.com"),
+  alternates: {
+    canonical: "./",
+  },
   title: {
     default: `${COMPANY_INFO.name} | Custom Software & Web Application Development`,
     template: `%s | ${COMPANY_INFO.name}`,
@@ -34,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://quickgrabber.com",
+    url: "https://www.quickgrabber.com",
     title: `${COMPANY_INFO.name} | Custom Software & Web Applications`,
     description:
       "Transforming business challenges into practical, scalable digital products and custom software solutions.",
@@ -47,7 +50,11 @@ export const metadata: Metadata = {
       "Custom software engineering and high-performance web application development.",
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "32x32" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png" }],
   },
 };
 
@@ -60,8 +67,8 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: COMPANY_INFO.name,
-    url: "https://quickgrabber.com",
-    logo: "https://quickgrabber.com/logo.png",
+    url: "https://www.quickgrabber.com",
+    logo: "https://www.quickgrabber.com/logo.png",
     description: COMPANY_INFO.description,
     address: {
       "@type": "PostalAddress",

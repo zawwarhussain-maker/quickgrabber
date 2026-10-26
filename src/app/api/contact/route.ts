@@ -2,6 +2,23 @@ import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { contactFormSchema } from "@/lib/validations/contact";
 
+export async function GET() {
+  return NextResponse.json(
+    {
+      status: "ok",
+      endpoint: "/api/contact",
+      methods: ["POST"],
+      message: "QuickGrabber inquiry API is operational. Submit POST requests to send messages.",
+    },
+    {
+      status: 200,
+      headers: {
+        "X-Robots-Tag": "noindex, nofollow, noarchive",
+      },
+    }
+  );
+}
+
 export async function POST(req: NextRequest) {
   try {
     const json = await req.json();

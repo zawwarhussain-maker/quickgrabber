@@ -5,8 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/"],
+      disallow: ["/api/", "/api/*"],
     },
-    sitemap: "https://quickgrabber.com/sitemap.xml",
+    sitemap: "https://www.quickgrabber.com/sitemap.xml",
   };
 }

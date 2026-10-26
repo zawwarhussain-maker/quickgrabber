@@ -76,7 +76,7 @@ cp .env.example .env.local
 
 Configure your environment variables:
 ```env
-NEXT_PUBLIC_SITE_URL=https://quickgrabber.com
+NEXT_PUBLIC_SITE_URL=https://www.quickgrabber.com
 RESEND_API_KEY=re_your_api_key_here
 CONTACT_EMAIL=contact@quickgrabber.com
 ```
