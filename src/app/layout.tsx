@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.quickgrabber.com"),
+  metadataBase: new URL("https://www.quickgrabberllc.com"),
   alternates: {
     canonical: "./",
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.quickgrabber.com",
+    url: "https://www.quickgrabberllc.com",
     title: `${COMPANY_INFO.name} | Custom Software & Web Applications`,
     description:
       "Transforming business challenges into practical, scalable digital products and custom software solutions.",
@@ -67,8 +67,8 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: COMPANY_INFO.name,
-    url: "https://www.quickgrabber.com",
-    logo: "https://www.quickgrabber.com/logo.png",
+    url: "https://www.quickgrabberllc.com",
+    logo: "https://www.quickgrabberllc.com/logo.png",
     description: COMPANY_INFO.description,
     address: {
       "@type": "PostalAddress",

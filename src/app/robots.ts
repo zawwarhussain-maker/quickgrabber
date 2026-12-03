@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/", "/api/*"],
     },
-    sitemap: "https://www.quickgrabber.com/sitemap.xml",
+    sitemap: "https://www.quickgrabberllc.com/sitemap.xml",
   };
 }
